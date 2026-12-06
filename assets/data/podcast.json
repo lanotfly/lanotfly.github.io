@@ -1,6 +1,15 @@
 {
   "bbc": [
     {
+      "title": "US military executes Fort Hood killer by firing squad",
+      "summary": "The US military has executed Nidal Hasan by firing squad at the Fort Hood base, where he killed 13 people. Survivors of the mass shooting described it as a moment of closure. Also: Pakistan's army fights separatist rebels to free hostages in Balochistan; who will be the UN's next leader; Welsh sheep are put inside virtual fences; and a music composer explains how the soundtrack to \"Behemoth!\" was a group project. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Former US army major, Nidal Hasan, who shot dead 13 people at Fort Hood, Texas. Credit: Bell County Sheriff's Office",
+      "link": "https://www.bbc.co.uk/programmes/p0prr3vv",
+      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prr3rh.mp3",
+      "date": "Sun, 06 Dec 2026 03:50:00 +0000",
+      "duration": "1820",
+      "source": "BBC Global News Podcast"
+    },
+    {
       "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
       "summary": "In 2007, Gloria Stewart started the \"Home Alone At Christmas\" lunches, because she was worried about elderly people spending the holiday on their own. Every year since, hundreds of strangers have come together to enjoy a free meal and great company thanks to Gloria's kindness. She's preparing for her final Christmas lunch this year, and after that she will hand the baton on to a new host. Also: California has opened its long-awaited Wallis Annenberg Wildlife Crossing near Los Angeles. The bridge is designed to help mountain lions and other animals move safely between habitats in the Santa Monica mountains without risking traffic. We hear about a customised period tracking app and a podcast helping young women in Nepal to better understand their monthly cycle. An Australian police officer shares the story of how he and a colleague unexpectedly helped deliver a baby girl at the side of a road. Venezuela has set a new Guinness World Record for the largest marching band. And the new type of Antarctic sea worm with ''blond locks'' so striking that scientists named it after Dolly Parton. (Photo: Gloria Stewart, host of the 'Home Alone at Christmas' lunches in Sheffield, UK. Credit: BBC) Presenter: Chantal Hartle Music: Iona Hampson",
       "link": "https://www.bbc.co.uk/programmes/p0prhpss",
@@ -1545,15 +1554,6 @@
       "link": "https://www.bbc.co.uk/programmes/p0p8f710",
       "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0p8f6jl.mp3",
       "date": "Mon, 07 Sep 2026 15:35:00 +0000",
-      "duration": "1761",
-      "source": "BBC Global News Podcast"
-    },
-    {
-      "title": "Historic win for far-right in Germany",
-      "summary": "Germany's Alternative for Germany (AfD) party is heading for a dramatic victory in the eastern state of Saxony-Anhalt, far ahead of its mainstream rivals. Although it is projected to fall short of a majority, the AfD says it has won a mandate to govern. Commentators and political opponents speak of the outcome as a watershed and break with the past. No far-right party has won control of a German state since World War Two. Also: Ukraine's President Volodymyr Zelensky says he expects the war with Russia to continue into the winter, following talks with Donald Trump's top envoys in Kyiv. The BBC investigates the claim that individuals working for the Saudi government may have been involved in the 9/11 attacks. Iran warns of \"a faster, heavier, and more painful response\" to US attacks, as hostilities between the two sides escalate. At least five people have been killed and five others injured after a cargo plane sped off a runway at Miami International Airport. Portugal gives festival-goers wristbands that can instantly detect the date-rape drug GHB. We look at how Nigeria's problems with mass abductions from schools are affecting children's access to education. A volcanic eruption in Indonesia disrupts thousands of flights, and how sleep tracking can actually make your sleep worse. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Ulrich Siegmund during a far-right Alternative for Germany (AfD) election party following Saxony-Anhalt state election, in Magdeburg, Germany, 06 September 2026. Credit: EPA/Shutterstock",
-      "link": "https://www.bbc.co.uk/programmes/p0p8b9hf",
-      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0p8b9dv.mp3",
-      "date": "Mon, 07 Sep 2026 04:18:00 +0000",
       "duration": "1761",
       "source": "BBC Global News Podcast"
     },
@@ -17587,25 +17587,25 @@
     "bbc": {
       "ok": true,
       "count": 295,
-      "checkedAt": "2026-12-06T01:16:41+00:00"
+      "checkedAt": "2026-12-06T08:58:39+00:00"
     },
     "chronicle": {
       "ok": true,
       "count": 1657,
-      "checkedAt": "2026-12-06T01:16:41+00:00"
+      "checkedAt": "2026-12-06T08:58:39+00:00"
     },
     "english": {
       "ok": true,
       "count": 1024,
-      "checkedAt": "2026-12-06T01:16:42+00:00"
+      "checkedAt": "2026-12-06T08:58:39+00:00"
     },
     "japanese": {
       "ok": true,
       "count": 772,
-      "checkedAt": "2026-12-06T01:16:42+00:00"
+      "checkedAt": "2026-12-06T08:58:40+00:00"
     }
   },
-  "updatedAt": "2026-12-06T01:16:43+00:00",
+  "updatedAt": "2026-12-06T08:58:40+00:00",
   "english": [
     {
       "title": "Living Away from Home / Life in Bangkok 🇹🇭 (with Michael Lavers) [1010]",
