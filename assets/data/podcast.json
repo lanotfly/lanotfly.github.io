@@ -1,6 +1,15 @@
 {
   "bbc": [
     {
+      "title": "NASA publishes 'magical' first images from new telescope",
+      "summary": "NASA has released the first images from its new space telescope, mapping everything from far-flung galaxies to exploding stars. The pictures - described as \"nothing short of magical\" - allow us to see more of the Universe than ever before. Also: Flooding in Gaza is destroying tents sheltering displaced Palestinians. China urges US authorities to punish teenagers accused of killing an immigrant chef. The UK announces plans to ban under-16s from using social media. North Korea's government is trying to get its citizens to crowdfund warships. Christopher Nolan's The Odyssey leads the race for this year's Golden Globes. And the hit TV show, Only Murders in the Building, starring Selena Gomez, relocates to London. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Image captured by NASA's Nancy Grace Roman Space Telescope showing part of the Carina Nebula Complex. Credit: Reuters",
+      "link": "https://www.bbc.co.uk/programmes/p0ps164l",
+      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3",
+      "date": "Tue, 08 Dec 2026 05:53:00 +0000",
+      "duration": "1720",
+      "source": "BBC Global News Podcast"
+    },
+    {
       "title": "Global battery giant suffers cyber attack",
       "summary": "The South Korean battery maker, LG Energy Solution, has been restarting some of its operations, a day after suffering a suspected ransomware attack; production has resumed at seven of its 15 global factories; the company is one of the biggest makers of electric vehicle and mobile phone batteries worldwide. Also: US shares open for their first 23-hour session in Asia, ushering in a new era of round-the-clock trading in the world's biggest stock markets. A new TV version of the Harry Potter books is to be streamed from Christmas Day. We consider how the US government may try to oversee work by AI companies to safeguard encryption. Residents in the southern Somalian city of Baidoa report at least 40 deaths in heavy fighting between government and rebel forces. A woman jailed for 30 years in Belgium for the murder of her former husband has escaped after swapping places with her daughter during a family prison visit. And the Neolithic site, Stonehenge, in south-west England, has been granted a licence to hold weddings. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: The logo of LG Energy Solution displayed at the company headquarters in Seoul, South Korea Credit: Reuters",
       "link": "https://www.bbc.co.uk/programmes/p0pryx8k",
@@ -1546,15 +1555,6 @@
       "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0p8vdj9.mp3",
       "date": "Thu, 10 Sep 2026 04:35:00 +0000",
       "duration": "1609",
-      "source": "BBC Global News Podcast"
-    },
-    {
-      "title": "Israel hits back at sanctions on settlers",
-      "summary": "The Israeli government takes retaliatory action after Britain, France and Canada impose sanctions on illegal settlements in the occupied West Bank. Israel's Foreign Minister Gideon Saar has announced countermeasures including shutting the UK's consulate in East Jerusalem. Also: fighting between US and Iranian forces flares again with the Americans striking Iranian oil tankers and Tehran targeting a US military base. Newly released files show that toxic air quality was being recorded in Manhattan soon after the 9/11 attacks even as officials played down health risks to the public. A global survey finds a dramatic decline in teenagers' performance at school in the digital era. British scientists are developing a screening test that can show whether a patient has a brain tumour by analysing their tears. And fans celebrate as the legendary TV show, Star Trek, turns sixty. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Israeli minister of foreign affairs Gideon Saar speaks at a news conference in Jerusalem, after the UK and other countries announce sanctions on settlements in the occupied West Bank. Credit: EPA/Shutterstock",
-      "link": "https://www.bbc.co.uk/programmes/p0p8n6sy",
-      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0p8n6rd.mp3",
-      "date": "Wed, 09 Sep 2026 04:12:00 +0000",
-      "duration": "1593",
       "source": "BBC Global News Podcast"
     },
     {
@@ -17596,25 +17596,25 @@
     "bbc": {
       "ok": true,
       "count": 294,
-      "checkedAt": "2026-12-07T22:58:05+00:00"
+      "checkedAt": "2026-12-08T08:16:53+00:00"
     },
     "chronicle": {
       "ok": true,
       "count": 1659,
-      "checkedAt": "2026-12-07T22:58:05+00:00"
+      "checkedAt": "2026-12-08T08:16:54+00:00"
     },
     "english": {
       "ok": true,
       "count": 1025,
-      "checkedAt": "2026-12-07T22:58:07+00:00"
+      "checkedAt": "2026-12-08T08:16:55+00:00"
     },
     "japanese": {
       "ok": true,
       "count": 773,
-      "checkedAt": "2026-12-07T22:58:08+00:00"
+      "checkedAt": "2026-12-08T08:16:55+00:00"
     }
   },
-  "updatedAt": "2026-12-07T22:58:09+00:00",
+  "updatedAt": "2026-12-08T08:16:55+00:00",
   "english": [
     {
       "title": "Phrased & Confused: Great Quotations and what they (Really) Mean ✍️ (with Eli Burnstein) [1011]",
