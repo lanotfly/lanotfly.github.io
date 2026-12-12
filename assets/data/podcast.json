@@ -1,6 +1,15 @@
 {
   "bbc": [
     {
+      "title": "Are planned festive ceasefires in Ukraine just a gesture?",
+      "summary": "President Trump announces a proposed Russia-Ukraine truce period over Christmas and New Year - but will it lead to anything more? Experts say a holiday truce is unlikely to be honoured or result in a lasting peace. Also: US gunman kills one person at a mosque in Milwaukee; the White House reportedly warns Cuban leaders to go into exile or prepare for a military invasion; hundreds of head injury claims are thrown out in a landmark rugby case; Anthony Joshua beats Tyson Fury to become three-time boxing world champion; why the remains of William the Conqueror are being exhumed; and how human speech follows the same pattern as birdsong. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Rescuers work at a site of a municipal passenger bus destroyed during a deadly Russian military attack in Zaporizhzhia, Ukraine. Credit: Reuters",
+      "link": "https://www.bbc.co.uk/programmes/p0psvfxb",
+      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psvfq4.mp3",
+      "date": "Sat, 12 Dec 2026 04:38:00 +0000",
+      "duration": "1653",
+      "source": "BBC Global News Podcast"
+    },
+    {
       "title": "Passport hacker: 'I wanted to expose security risk'",
       "summary": "Nigeria confirms its border control system was breached last year, after a hacker said he'd managed to obtain the passport details and visa applications of millions of people, including those of royals and politicians. Also: Ukraine's intelligence services blame Russia for explosion in Kyiv that killed high-ranking army general. Almost a year after US imposed fuel blockade on Cuba, we examine its effect on people’s mental health. Heavyweight boxers Tyson Fury and Anthony Joshua to finally meet in the ring in the early hours of Saturday morning. Punch, the tiny Japanese macaque who became an internet star for his attachment to a cuddly toy orangutan, has died at just one year old. Videos of him wandering in his enclosure clutching the stuffed toy to cope with his loneliness, captured the hearts of many around the world. Morocco announces plans to spend nearly a million dollars to create rain by seeding clouds. And the mystery of 20 skeletons unearthed during archeological excavations at the Tower of London. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Close up of British passport Credit: Press Association",
       "link": "https://www.bbc.co.uk/programmes/p0psrxh3",
@@ -1558,15 +1567,6 @@
       "source": "BBC Global News Podcast"
     },
     {
-      "title": "Dario Amodei from AI's Anthropic issues a stark warning",
-      "summary": "The CEO of Anthropic has warned that the increasing rate of development could lead to rogue artificial intelligence agents taking over the internet, potentially causing hundreds of billions of dollars in damage. Elon Musk and the OpenAI boss Sam Altman both said they agreed with Dario Amodei whilst a former Anthropic researcher, Jacob Coxon, has told the BBC there was a strong chance that all humans could die in the immediate future without a slowdown. Also, the Reform UK right-wing populist party receives two donations worth nearly 100 million dollars. The Indian-British novelist, Salman Rushdie, speaks to the BBC about a new film which documents his attempted murder with never-before-seen footage of the attack. Yemen says it has struck back against Houthi fighters in the strategic coastal city of Mocha. Chile is in mourning after at least sixteen elderly people were killed in a fire at a nursing home. And Kazakhstan's Elena Rybakina proves why she's the women's world number one in tennis after winning the US Open in New York. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: CEO and Co-Founder of Anthropic Dario Amodei speaks during the 56th annual World Economic Forum meeting in Davos, Switzerland Credit: REUTERS/Denis Balibouse",
-      "link": "https://www.bbc.co.uk/programmes/p0p9cx38",
-      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0p9cwzs.mp3",
-      "date": "Sun, 13 Sep 2026 03:48:00 +0000",
-      "duration": "1761",
-      "source": "BBC Global News Podcast"
-    },
-    {
       "title": "The Happy Pod: The choir proud to admit they can't sing",
       "summary": "The Off-Key Choir in Southport on Merseyside has a simple motto: just because you can't sing doesn't mean you shouldn't. Around 80 members come together every week to sing their hearts out, without the pressure to hit all the right notes. Since it was formed in 2018, the choir has also acted as a support group. It has become so popular there is now a waiting list to join. Also: the successful canopy bridge project giving animals a safe way to cross roads in the vast Amazon rainforest. How a pirate ship themed video game is helping stroke survivors in Mexico to regain mobility. A pilot scheme from Guide Dogs is turning ultrasound scans into 3D printed models for expectant parents with sight loss to feel their unborn baby's features. Campaigners across Africa are celebrating after a UN vote to adopt a new world map reflecting the true size of the continent. Plus, as a new Gruffalo book is released, we hear why the original story resonates with so many children. (Image: Sheila Byrne, member of the Off-Key Choir. Credit: BBC) Presenter: Chantal Hartle. Music: Iona Hampson",
       "link": "https://www.bbc.co.uk/programmes/p0p959gj",
@@ -2666,6 +2666,15 @@
     }
   ],
   "chronicle": [
+    {
+      "title": "【土曜版 #103】毎日100本のニュースから世界の構造を読み解く。AI時代のリサーチ術とは（ゲスト：コムギさん）",
+      "summary": "今回のゲストは、リサーチャーのコムギさんです。毎日100本のニュースを読み、異なる産業の動きから共通する構造を見出すコムギさん。新刊『資本主義のトリセツ』を事例に挙げながら、ニュースから経済構造を読み解く方法論を伺いました。AIの登場で廃業を覚悟したリサーチャーが、2年間の試行錯誤を経て見出した、人間ならではの仕事とは。AI時代を生きるビジネスパーソンにとって、示唆に富むインタビューになりました。 ▼Podcast Studio Chronicle YouTubeチャンネル ⁠https://www.youtube.com/@PodcastStudioChronicle ▼出演： 野村高文（Podcastプロデューサー／Podcast Studio Chronicle代表） https://x.com/nmrtkfm ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠ コムギ／リサーチャー ビジネス書の編集者、グローバルWebメディア日本版の編集長、シンガポールを拠点とするWeb3ファンドの共同創業者などを経て、現在はリサーチャーとして活動。経済・ビジネス分野を中心に毎日100本のニュースを読み、なぜその事業が成り立つのかを構造と原理から説明することを得意とする。企業経営者の意思決定を支援するリサーチ業務を手がけるほか、TBS Podcast「コムギコ 資本主義をハックしろ！」のパーソナリティを務める。 ▼新刊『資本主義のトリセツ』 https://amzn.asia/d/0dB8KpeJ ▼TBS Podcast「コムギコ 資本主義をハックしろ！」 https://open.spotify.com/show/4MPPE9yNaZjgRIbGi6F5PB?si=f0d9ea8f254b47be ▼News Connect 土曜版・日曜版・夕刊版 Spotifyプレイリストはこちら 🟢土曜版 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://open.spotify.com/playlist/3MKhzjyNlx96n2Khmt35EK⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ 🔴日曜版 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://open.spotify.com/playlist/2cAjmNYGXvSXCtPujQSNVb⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ 🔵夕刊版 国際欄 https://open.spotify.com/playlist/3CtpYOPniQT6FEuByBdfg3 🟣夕刊版 文化欄 ⁠⁠⁠ https://open.spotify.com/playlist/6DSiNeJQwWhV982h3BxOyg ▼支援プログラム「Chronicleサポーター」については、こちらをご参照ください。 https://chronicle-inc.net/support LISTENで開く",
+      "link": "https://listen.style/p/smbslbmi/ksprqgyr",
+      "audioUrl": "https://anchor.fm/s/81fb5eec/podcast/play/131164838/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439086446-44100-2-3745f05ad30828.mp3",
+      "date": "Fri, 11 Dec 2026 20:00:00 +0000",
+      "duration": "01:04:56",
+      "source": "Chronicle News Connect"
+    },
     {
       "title": "【12月11日】FRBが利上げ、トランプ氏の要求拒む－株安でも助けない中央銀行へ？",
       "summary": "【このPodcastについて】 News Connect（ニュースコネクト）あなたと経済をつなぐ5分間 1日1つ5分間で、国際政治や海外のビジネスシーンを中心に、世界のメガトレンドがわかるニュースを解説。朝の支度や散歩、通勤、家事の時間などにお聴きいただけるとうれしいです。 ▼出演：野上英文（Bloomberg Managing Editor, Japan Digital Lead） https://twitter.com/Hi_noga3 ▼出演番組\\ Big Take Asia：ユニクロ・柳井正氏に直撃、アメリカ内陸部制覇の執念（Podcast） https://www.bloomberg.com/jp/news/features/2026-04-09/TD7WYFKIUPT000 ▼支援プログラム「Chronicleサポーター」については、こちらをご参照ください。 https://chronicle-inc.net/support](https://chronicle-inc.net/support ▼参考ニュース：（いずれもブルームバーグ） 「FRBプット」見直し招くか－株価それほど重視せずとウォーシュ議長 https://www.bloomberg.com/jp/news/articles/2026-12-10/TPT7AGT9NJLV00 トランプ氏、FRBは利上げで米経済を「破壊」しようとしていると非難 https://www.bloomberg.com/jp/news/articles/2026-12-09/TPSRSOT9NJLU00 トランプ氏はFRBにどう利下げ圧力をかけているのか－独立性巡る攻防 https://www.bloomberg.com/jp/news/articles/2026-12-10/TPSX0RT9NJLS00 FRBの金利見通し示すドット・プロットとは－来年2回以上の利上げ予想 https://www.bloomberg.com/jp/news/articles/2026-12-10/TPSVXGT9NJLU00 ウォーシュFRB議長、2027年に情報発信の変更を予想－事前通知を約束 https://www.bloomberg.com/jp/news/articles/2026-12-10/TPSR45T9NJLV00 【日本市況】株反発、FOMC通過し安堵感－円は160円台後半、介入警戒 https://www.bloomberg.com/jp/news/articles/2026-12-10/TPSWETT9NJLT00 LISTENで開く",
@@ -17659,25 +17668,25 @@
     "bbc": {
       "ok": true,
       "count": 296,
-      "checkedAt": "2026-12-11T18:19:15+00:00"
+      "checkedAt": "2026-12-12T09:56:41+00:00"
     },
     "chronicle": {
       "ok": true,
-      "count": 1664,
-      "checkedAt": "2026-12-11T18:19:15+00:00"
+      "count": 1665,
+      "checkedAt": "2026-12-12T09:56:41+00:00"
     },
     "english": {
       "ok": true,
       "count": 1025,
-      "checkedAt": "2026-12-11T18:19:18+00:00"
+      "checkedAt": "2026-12-12T09:56:42+00:00"
     },
     "japanese": {
       "ok": true,
       "count": 774,
-      "checkedAt": "2026-12-11T18:19:18+00:00"
+      "checkedAt": "2026-12-12T09:56:42+00:00"
     }
   },
-  "updatedAt": "2026-12-11T18:19:18+00:00",
+  "updatedAt": "2026-12-12T09:56:42+00:00",
   "english": [
     {
       "title": "Phrased & Confused: Great Quotations and what they (Really) Mean ✍️ (with Eli Burnstein) [1011]",
