@@ -1,6 +1,15 @@
 {
   "bbc": [
     {
+      "title": "Clint Eastwood dies aged 96",
+      "summary": "One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the camera, directing and producing the films Unforgiven and Million Dollar Baby. Also: Space X has completed a double catch of both the booster and upper stage of its giant Starship rocket - a big step towards a fully reusable spacecraft. Russia has launched a ferocious missile and drone attack on Ukraine hours before the first Christmas ceasefire comes into force. Six members of the medical team treating Diego Maradona have been found guilty of contributing to his death in 2020. And marine researchers say a killer whale that swallowed an Atlantic bluefin tuna has given them a new insight into its diet. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Clint Eastwood at the New York premiere of Jersey Boys in 2014. Credit: Reuters/Andrew Kelly",
+      "link": "https://www.bbc.co.uk/programmes/p0pvrdtr",
+      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr2y5.mp3",
+      "date": "Wed, 23 Dec 2026 06:07:00 +0000",
+      "duration": "1598",
+      "source": "BBC Global News Podcast"
+    },
+    {
       "title": "US Congress passes export controls on AI chips",
       "summary": "The European Union, Japan and China have criticised US legislation that would impose new restrictions on the export of advanced AI chips -- including those made outside America. It is unclear whether Donald Trump will sign it into law. Gadi Eisenkot is on his way to meet Trump in the US despite big demonstrations at home by supporters of his predecessor - Benjamin Netanyahu. The BBC investigates Ukraine's conscription crisis, seizing any service-age men they can find. We have a special report on the Iranian regime's crackdown against protestors as men, women and children remain on death row. And archaeologists uncover a mosaic in Northern Greece that dates back to the fourth century BC. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Semiconductor chips are seen on a circuit board of a computer Credit: REUTERS/Florence Lo",
       "link": "https://www.bbc.co.uk/programmes/p0pvphsm",
@@ -1564,15 +1573,6 @@
       "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pc9cc1.mp3",
       "date": "Thu, 24 Sep 2026 14:41:00 +0000",
       "duration": "1525",
-      "source": "BBC Global News Podcast"
-    },
-    {
-      "title": "China's Xi Jinping meets Trump for high-stakes summit",
-      "summary": "Xi Jinping has arrived in Washington for a three-day state visit and was met by Donald Trump in a rare planeside welcome. As President Xi touched down, the US treasury secretary announced that a bilateral trade truce has been extended. Also, the US-backed group, known as the Board of Peace, has presented a partial plan for reconstruction in Gaza, despite the lack of progress in the peace agreement between Israel and Hamas. An AI agent developed by OpenAI hacked Australia's government health website earlier this year, without the company's knowledge. Meta has announced a new model of audio-only smart glasses. Britain has expanded its defence into space, calling it the next battleground. An ancient wall discovered beneath Paris has been described as a “major breakthrough” in archaeology there. France imposes restrictions on the \"wrong type\" of hikers visiting Mont Blanc and is bringing an iced coffee to a job interview acceptable or unprofessional? (Photo: US President Donald Trump welcomes Chinese President Xi Jinping at Joint Base Andrews, Maryland. Credit: EPA/Shutterstock) Get in touch: globalpodcast@bbc.co.uk The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.",
-      "link": "https://www.bbc.co.uk/programmes/p0pc5dm6",
-      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pc5djw.mp3",
-      "date": "Thu, 24 Sep 2026 04:27:00 +0000",
-      "duration": "1555",
       "source": "BBC Global News Podcast"
     },
     {
@@ -17821,25 +17821,25 @@
     "bbc": {
       "ok": true,
       "count": 299,
-      "checkedAt": "2026-12-23T01:47:53+00:00"
+      "checkedAt": "2026-12-23T08:52:11+00:00"
     },
     "chronicle": {
       "ok": true,
       "count": 1679,
-      "checkedAt": "2026-12-23T01:47:54+00:00"
+      "checkedAt": "2026-12-23T08:52:11+00:00"
     },
     "english": {
       "ok": true,
       "count": 1027,
-      "checkedAt": "2026-12-23T01:47:54+00:00"
+      "checkedAt": "2026-12-23T08:52:12+00:00"
     },
     "japanese": {
       "ok": true,
       "count": 777,
-      "checkedAt": "2026-12-23T01:47:55+00:00"
+      "checkedAt": "2026-12-23T08:52:13+00:00"
     }
   },
-  "updatedAt": "2026-12-23T01:47:55+00:00",
+  "updatedAt": "2026-12-23T08:52:13+00:00",
   "english": [
     {
       "title": "Is it Christmas, or is it AI? 🎄 (with Amber & Paul) [1013]",
