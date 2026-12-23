@@ -1,6 +1,15 @@
 {
   "bbc": [
     {
+      "title": "Hezbollah attempts to shut down Lebanon's capital",
+      "summary": "Supporters of the Iranian-backed group Hezbollah have blocked roads across Beirut in continuing protests against efforts to disarm the group. Lebanon's prime minister has called for tougher action against Hezbollah. Also: Kenya announces the country is free of Ebola, but conflict is fuelling the spread of the virus in the Democratic Republic Congo. Israel's new Prime Minister Gadi Eisenkot holds talks with President Trump on Iran and Syria. Will the meeting mark a reset in strained relations between the US and Israel? We hear from the German dubbing artists taking the streaming giant Netflix to court over attempts to replicate their voices with AI. Serbia's upcoming presidential election has been overshadowed by a massive explosion at a munitions plant earlier this month. And the European Mistletoe claims a world record, as researchers say the plant has the longest genome of any organism yet sequenced. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Lebanese army soldiers stand guard during an anti-government protest by Hezbollah supporters in Beirut, Lebanon Credit: EPA/Shutterstock",
+      "link": "https://www.bbc.co.uk/programmes/p0pvtzzg",
+      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvtwz5.mp3",
+      "date": "Wed, 23 Dec 2026 15:03:00 +0000",
+      "duration": "1670",
+      "source": "BBC Global News Podcast"
+    },
+    {
       "title": "Clint Eastwood dies aged 96",
       "summary": "One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the camera, directing and producing the films Unforgiven and Million Dollar Baby. Also: Space X has completed a double catch of both the booster and upper stage of its giant Starship rocket - a big step towards a fully reusable spacecraft. Russia has launched a ferocious missile and drone attack on Ukraine hours before the first Christmas ceasefire comes into force. Six members of the medical team treating Diego Maradona have been found guilty of contributing to his death in 2020. And marine researchers say a killer whale that swallowed an Atlantic bluefin tuna has given them a new insight into its diet. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Clint Eastwood at the New York premiere of Jersey Boys in 2014. Credit: Reuters/Andrew Kelly",
       "link": "https://www.bbc.co.uk/programmes/p0pvrdtr",
@@ -1564,15 +1573,6 @@
       "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pcf0g3.mp3",
       "date": "Fri, 25 Sep 2026 04:25:00 +0000",
       "duration": "1702",
-      "source": "BBC Global News Podcast"
-    },
-    {
-      "title": "Rogue OpenAI agent hacks government site",
-      "summary": "Australia launches an urgent review after an AI agent belonging to OpenAI hacked a government healthcare portal. The government has set up a taskforce to examine what happened and whether laws were broken. The Prime Minister Anthony Albanese accused OpenAI of an \"unacceptable delay\" in informing the authorities about the intrusion. In response, OpenAI said \"our models took actions we did not intend\" and that it found no record of patient data being accessed. Also: Three US news outlets are denied access to the White House despite a ruling from a US judge overturning President Trump's ban. Tigrayan rebels say they are in a \"full-blown war\" with the Ethiopian government. As he begins a state visit to Washington, President Xi Jinping says China and the US should be partners, not rivals. Researchers find elephants use medicinal plants to treat themselves. The Afghan cyclist who disguised herself as a man to evade Taliban, wins a silver medal at the Asian Games. And joy in Thailand as a young Thai singer wins America's Got Talent. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Illustration showing the Australian Medicare smartphone app and medicare card. Credit: Lisa Maree Williams/Getty Images",
-      "link": "https://www.bbc.co.uk/programmes/p0pc9f1y",
-      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pc9cc1.mp3",
-      "date": "Thu, 24 Sep 2026 14:41:00 +0000",
-      "duration": "1525",
       "source": "BBC Global News Podcast"
     },
     {
@@ -17821,25 +17821,25 @@
     "bbc": {
       "ok": true,
       "count": 299,
-      "checkedAt": "2026-12-23T08:52:11+00:00"
+      "checkedAt": "2026-12-23T16:42:00+00:00"
     },
     "chronicle": {
       "ok": true,
       "count": 1679,
-      "checkedAt": "2026-12-23T08:52:11+00:00"
+      "checkedAt": "2026-12-23T16:42:01+00:00"
     },
     "english": {
       "ok": true,
       "count": 1027,
-      "checkedAt": "2026-12-23T08:52:12+00:00"
+      "checkedAt": "2026-12-23T16:42:02+00:00"
     },
     "japanese": {
       "ok": true,
       "count": 777,
-      "checkedAt": "2026-12-23T08:52:13+00:00"
+      "checkedAt": "2026-12-23T16:42:02+00:00"
     }
   },
-  "updatedAt": "2026-12-23T08:52:13+00:00",
+  "updatedAt": "2026-12-23T16:42:02+00:00",
   "english": [
     {
       "title": "Is it Christmas, or is it AI? 🎄 (with Amber & Paul) [1013]",
