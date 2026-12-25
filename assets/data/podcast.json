@@ -1,6 +1,15 @@
 {
   "bbc": [
     {
+      "title": "Netherlands bans Meta smart glasses",
+      "summary": "A Dutch court has banned the sale of Meta's AI-powered smart glasses in the Netherlands over privacy concerns. The tech giant says it will appeal. Also: Donald Trump says he'll decide \"in the next couple of weeks\" whether to launch a US military operation in Cuba. A suicide bombing at a funeral kills more than 20 people in Pakistan's Khyber Pakhtunkhwa province. Britain's government urges women to have more children, as global birth rates continue to fall. And dreams of a white Christmas...in Australia. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Meta CEO Mark Zuckerberg presents the new line of smart glasses during the Meta Connect event at the company's headquarters in Menlo Park, California, US, September 23 2026. Credit: Reuters/Carlos Barria",
+      "link": "https://www.bbc.co.uk/programmes/p0pw246q",
+      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw23z7.mp3",
+      "date": "Fri, 25 Dec 2026 05:42:00 +0000",
+      "duration": "1659",
+      "source": "BBC Global News Podcast"
+    },
+    {
       "title": "Ukraine and Russia accuse each other of ceasefire violations",
       "summary": "Ukraine and Russia accuse each other of violating a Christmas ceasefire. Russia says there were 300 breaches by Ukraine. Kyiv accuses Moscow of drone and artillery attacks. Earlier President Zelensky of Ukraine called for an extension of the 48-hour ceasefire to a full two weeks. Also: A court in Bangkok sentences 3 former student activists to prison over speeches they gave calling for a review of the Thai monarchy. South Korea's appeals court has sentenced the leader of the Unification Church to two years and four months in prison. The world's two economic superpowers -- the US and China -- agree to extend their trade truce until July next year. And concern is on the rise about the existential threat of AI, but are important questions being ignored? The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Christmas tree covered by anti-drone netting in Zaporizhzhia, Ukraine. Credit: REUTERS",
       "link": "https://www.bbc.co.uk/programmes/p0pw06ky",
@@ -1564,15 +1573,6 @@
       "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pck7sx.mp3",
       "date": "Sat, 26 Sep 2026 11:00:00 +0000",
       "duration": "1539",
-      "source": "BBC Global News Podcast"
-    },
-    {
-      "title": "Manchester City could face historic punishment",
-      "summary": "One of the world's richest football clubs, Manchester City, is found guilty of breaching dozens of financial rules and could face compensation claims from rivals. Also; Iran extends a new offer to the US to reopen the Strait of Hormuz within a week; Pope Leo warns against the dangers of AI on a state visit to France; The head of the BBC, Matt Brittin, says AI could be used to create and present programmes in the future; South Africa's new ambassador to the US rejects President Trump's claims of mass violence against white Afrikaners like himself; FBI agents tell the BBC of their shock, fear and anger after hackers access the private and personal information of the agency's entire workforce; And we profile China's first lady, Peng Liyuan, the wife of President Xi as the couple end their state visit to the US. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Kevin De Bruyne lifts the Premier League trophy with team-mates. Credit: PA",
-      "link": "https://www.bbc.co.uk/programmes/p0pcl84l",
-      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pcl81p.mp3",
-      "date": "Sat, 26 Sep 2026 03:44:00 +0000",
-      "duration": "1549",
       "source": "BBC Global News Podcast"
     },
     {
@@ -17848,25 +17848,25 @@
     "bbc": {
       "ok": true,
       "count": 299,
-      "checkedAt": "2026-12-25T01:54:32+00:00"
+      "checkedAt": "2026-12-25T09:07:46+00:00"
     },
     "chronicle": {
       "ok": true,
       "count": 1682,
-      "checkedAt": "2026-12-25T01:54:33+00:00"
+      "checkedAt": "2026-12-25T09:07:46+00:00"
     },
     "english": {
       "ok": true,
       "count": 1027,
-      "checkedAt": "2026-12-25T01:54:34+00:00"
+      "checkedAt": "2026-12-25T09:07:48+00:00"
     },
     "japanese": {
       "ok": true,
       "count": 778,
-      "checkedAt": "2026-12-25T01:54:34+00:00"
+      "checkedAt": "2026-12-25T09:07:48+00:00"
     }
   },
-  "updatedAt": "2026-12-25T01:54:34+00:00",
+  "updatedAt": "2026-12-25T09:07:48+00:00",
   "english": [
     {
       "title": "Is it Christmas, or is it AI? 🎄 (with Amber & Paul) [1013]",
