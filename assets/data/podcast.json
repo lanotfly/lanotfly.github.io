@@ -1,6 +1,15 @@
 {
   "bbc": [
     {
+      "title": "Explosions in Kyiv as ceasefire ends",
+      "summary": "There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI microchips. And Harry Potter returns to Hogwarts - but can a TV reboot recreate the magic? The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Aftermath of a Russian drone attack in Kyiv, Ukraine, 23 December 2026 Credit: REUTERS/Valentyn Ogirenko",
+      "link": "https://www.bbc.co.uk/programmes/p0pw4rbc",
+      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw4r8c.mp3",
+      "date": "Sat, 26 Dec 2026 04:27:00 +0000",
+      "duration": "1686",
+      "source": "BBC Global News Podcast"
+    },
+    {
       "title": "The Happy Pod: The best stories of 2026",
       "summary": "The Happy Pod's happiest stories of 2026; including the man who's saving lives with the surgeon who saved his. Mesfin Dollar met Jim Kauten when he travelled from his home in Ethiopia to the United States for two heart surgeries. Now, they operate together with the charity Heart Attack Ethiopia. Also, meet the dads behind the viral sensation 'pints & ponytails'. The sessions include men learning how to do hair at the pub, but it's also trying to break the stigma surrounding mental health in fatherhood. Plus, the best friends who turned out to be sisters. The mother using a tattoo to talk to her son, Hunter, who is autistic and non-speaking. Jessica Fletcher says it's had a huge impact on her relationship with her son. We hear from the creator of 'A View from a Bridge' who leaves an old telephone for people to pick up and have a chat. Joe Bloom's videos have been viewed millions of times and, listen to the songs inspired by a toddler. Stephen Spencer writes songs out of the stories his three year old daughter tells him which have been a hit online. (Photo: Mesfin Dollar, cardiovascular perfusionist (L) working with the man who saved his life, Dr Jim Kauten, cardiovascular surgeon (R). Credit Mesfin Dollar) Our weekly collection of inspiring, uplifting and happy news from around the world. Presenter: Holly Gibbs. Music composed by Iona Hampson",
       "link": "https://www.bbc.co.uk/programmes/p0pvm25h",
@@ -1564,15 +1573,6 @@
       "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pcgck2.mp3",
       "date": "Sun, 27 Sep 2026 19:00:00 +0000",
       "duration": "1657",
-      "source": "BBC Global News Podcast"
-    },
-    {
-      "title": "OpenAI warns of dozens more potential bot hacks",
-      "summary": "OpenAI says it has alerted dozens of global institutions, including governments, that their websites may have been accessed improperly by rogue AI agents. The US company says the bots sometimes tried to get information using \"extreme means\". Also: President Trump rejects Iran's proposal to reopen the Strait of Hormuz within a week; fighting erupts in Ethiopia's Tigray region stoking fears of a return to civil war; a court battle ends with a contentious Protestant march set to take place in Northern Ireland; Bangladesh launches a nationwide vaccination campaign amidst its worst-ever measles outbreak; Pope Leo celebrates Mass in Paris; we hear about a new film highlighting Tenzing Norgay's unique part in conquering Everest; and why zero-spend 'dopamine websites' are taking off around the world. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: A keyboard is placed in front of a displayed OpenAI logo. Credit: Dado Ruvić – Reuters",
-      "link": "https://www.bbc.co.uk/programmes/p0pcpghn",
-      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pcpf8s.mp3",
-      "date": "Sun, 27 Sep 2026 03:58:00 +0000",
-      "duration": "1727",
       "source": "BBC Global News Podcast"
     },
     {
@@ -17857,25 +17857,25 @@
     "bbc": {
       "ok": true,
       "count": 300,
-      "checkedAt": "2026-12-26T01:50:00+00:00"
+      "checkedAt": "2026-12-26T08:45:16+00:00"
     },
     "chronicle": {
       "ok": true,
       "count": 1682,
-      "checkedAt": "2026-12-26T01:50:00+00:00"
+      "checkedAt": "2026-12-26T08:45:16+00:00"
     },
     "english": {
       "ok": true,
       "count": 1027,
-      "checkedAt": "2026-12-26T01:50:01+00:00"
+      "checkedAt": "2026-12-26T08:45:17+00:00"
     },
     "japanese": {
       "ok": true,
       "count": 778,
-      "checkedAt": "2026-12-26T01:50:01+00:00"
+      "checkedAt": "2026-12-26T08:45:17+00:00"
     }
   },
-  "updatedAt": "2026-12-26T01:50:02+00:00",
+  "updatedAt": "2026-12-26T08:45:17+00:00",
   "english": [
     {
       "title": "Is it Christmas, or is it AI? 🎄 (with Amber & Paul) [1013]",
