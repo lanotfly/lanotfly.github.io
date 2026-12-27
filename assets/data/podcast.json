@@ -1,6 +1,15 @@
 {
   "bbc": [
     {
+      "title": "Cuban president vows not to surrender to US aggression",
+      "summary": "President Miguel Díaz-Canel says Cuba will not surrender in the face of US aggression, as American military activity fuels fears of an attack similar to the operation that ousted the Maduro regime in Venezuela. Also: Israel kills Hezbollah's military chief of staff in an airstrike in Lebanon. Ukraine deploys robots to rescue civilians from the front line. El Niño batters South America with extreme weather. Korean food wins over the world but struggles at home. And would you like a pet brick? The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Cuba's President Miguel Díaz-Canel and his wife Lis Cuesta attend an event in Havana, November 26 2026. Credit: Reuters/Norlys Perez",
+      "link": "https://www.bbc.co.uk/programmes/p0pw8f8y",
+      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw8f4p.mp3",
+      "date": "Sun, 27 Dec 2026 04:56:00 +0000",
+      "duration": "1695",
+      "source": "BBC Global News Podcast"
+    },
+    {
       "title": "Explosions in Kyiv as ceasefire ends",
       "summary": "There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI microchips. And Harry Potter returns to Hogwarts - but can a TV reboot recreate the magic? The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: Aftermath of a Russian drone attack in Kyiv, Ukraine, 23 December 2026 Credit: REUTERS/Valentyn Ogirenko",
       "link": "https://www.bbc.co.uk/programmes/p0pw4rbc",
@@ -1555,15 +1564,6 @@
       "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pcwvbw.mp3",
       "date": "Mon, 28 Sep 2026 15:10:00 +0000",
       "duration": "1560",
-      "source": "BBC Global News Podcast"
-    },
-    {
-      "title": "Five arrested over suspected plot to attack UK military base",
-      "summary": "Five men have been arrested over a suspected plot to attack a UK air base also used by the US military. Donald Trump said the men had planned to cause significant damage. Since March, the US has been launching attacks against Iran from the base in southern England. Police say they received a call during the night about three suspicious vehicles driving towards the area. Counter terrorism police are reportedly investigating whether Iran is linked to the incident. Also: We take you to the front lines of Houthi attacks in Yemen as the armed group makes more strategic advances; Twelve people are missing after an avalanche in the Himalayas; Venezuelans take to the streets demanding the return of the opposition leader Maria Corina Machado; And we look at the enduring allure of Route 66 as the famous highway celebrates its 100th birthday. The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk Photo: An image that circulated on social media following the arrests of five men near RAF Fairford Credit: The BBC is unable to verify the original source but has geolocated it and has confirmed it appears to be authentic.",
-      "link": "https://www.bbc.co.uk/programmes/p0pcspqh",
-      "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pcspdh.mp3",
-      "date": "Mon, 28 Sep 2026 04:36:00 +0000",
-      "duration": "1739",
       "source": "BBC Global News Podcast"
     },
     {
@@ -17866,25 +17866,25 @@
     "bbc": {
       "ok": true,
       "count": 300,
-      "checkedAt": "2026-12-27T02:38:59+00:00"
+      "checkedAt": "2026-12-27T09:30:15+00:00"
     },
     "chronicle": {
       "ok": true,
       "count": 1683,
-      "checkedAt": "2026-12-27T02:38:59+00:00"
+      "checkedAt": "2026-12-27T09:30:15+00:00"
     },
     "english": {
       "ok": true,
       "count": 1027,
-      "checkedAt": "2026-12-27T02:39:00+00:00"
+      "checkedAt": "2026-12-27T09:30:18+00:00"
     },
     "japanese": {
       "ok": true,
       "count": 778,
-      "checkedAt": "2026-12-27T02:39:00+00:00"
+      "checkedAt": "2026-12-27T09:30:18+00:00"
     }
   },
-  "updatedAt": "2026-12-27T02:39:01+00:00",
+  "updatedAt": "2026-12-27T09:30:18+00:00",
   "english": [
     {
       "title": "Is it Christmas, or is it AI? 🎄 (with Amber & Paul) [1013]",
